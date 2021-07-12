@@ -3,5 +3,5 @@
 **Usage**
 
 ```
-add_filter( 'orddd_is_holidays_excluded_from_dates_to_choose', '__return true' );
+add_filter( 'orddd_is_holidays_excluded_from_dates_to_choose', '__return_true' );
 ```
